@@ -25,6 +25,9 @@ allow_user_deletion: yes
 enable_require_login: yes
 enable_user_activation: no
 
+# Allow upload from paths
+galaxy_allow_path_paste: yes
+
 # GDPR compliance
 enable_beta_gdpr: no
 
