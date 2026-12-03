@@ -1235,7 +1235,7 @@ galaxy:
   # URL used to access this Galaxy server. Used outside of web contexts
   # such as in Galaxy markdown report generation.
   # Example value 'https://usegalaxy.org'
-  #instance_access_url: null
+  instance_access_url: {{ galaxy_url }}
 
   # E-mail domains blocklist is used for filtering out users that are
   # using disposable email addresses at registration.  If their
